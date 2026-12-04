@@ -32,7 +32,7 @@ services:
       - key: SENDER_EMAIL
         sync: false
       - key: CLIENT_URL
-        value: https://booknow-frontend.onrender.com
+        value: https://booknow-frontend-uib2.onrender.com
 
   - type: web
     name: booknow-frontend

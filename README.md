@@ -2,6 +2,20 @@
 
 BookNow is a movie ticket booking application for discovering movies, viewing showtimes, selecting seats, and managing bookings. It includes a customer-facing React app and an Express API with MongoDB persistence.
 
+**GitHub repository:** [DevHarshitKhandelwal/BookNow](https://github.com/DevHarshitKhandelwal/BookNow)
+
+**Live demo:** [BookNow](https://booknow-frontend-uib2.onrender.com/)
+
+## Screenshots
+
+### Customer home page
+
+![BookNow customer home page](./legacy-home-demo.png)
+
+### Admin dashboard
+
+![BookNow admin dashboard](./legacy-admin-demo.png)
+
 ## Features
 
 - Movie catalogue, details, and upcoming showtimes
@@ -181,7 +195,7 @@ The root `render.yaml` is a Render Blueprint that creates both the Express API a
 3. Enter the requested secrets when prompted. Use a hosted MongoDB URI (for example, MongoDB Atlas); Render does not create a MongoDB database for this project.
 4. Add the deployed frontend URL to Clerk's allowed origins and redirect URLs, and configure Stripe's webhook to `https://booknow-api.onrender.com/api/stripe`.
 
-The Blueprint connects the frontend to the API and configures client-side route rewrites. The frontend URL is `https://booknow-frontend.onrender.com`; if you rename the frontend service or use a custom domain, update `CLIENT_URL` on the API service to match. Free API services may sleep when idle and take longer to respond to the first request.
+The Blueprint connects the frontend to the API and configures client-side route rewrites. The frontend URL is `https://booknow-frontend-uib2.onrender.com`; if you rename the frontend service or use a custom domain, update `CLIENT_URL` on the API service to match. Free API services may sleep when idle and take longer to respond to the first request.
 
 ## GitHub setup
 
@@ -193,11 +207,11 @@ git add .
 git status
 git commit -m "Initial BookNow release"
 git branch -M main
-git remote add origin https://github.com/your-username/BookNow.git
+git remote add origin https://github.com/DevHarshitKhandelwal/BookNow.git
 git push -u origin main
 ```
 
-Replace `your-username` with your GitHub account name. If a Git remote is already configured, do not add a second `origin`.
+If a Git remote is already configured, do not add a second `origin`.
 
 ## License
 
