@@ -13,7 +13,7 @@ import userRouter from "./routes/userRoutes.js";
 import { stripeWebhooks } from "./controllers/stripeWebhooks.js";
 
 const app = express();
-const port = 3000;
+const port = Number(process.env.PORT || 3000);
 
 await connectDB();
 

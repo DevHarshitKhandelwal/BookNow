@@ -172,6 +172,17 @@ BookNow/
 - Use test-mode payment keys locally and configure production secrets in your hosting provider.
 - Verify `git status` before pushing to ensure local environment files are not staged.
 
+## Deploy to Render
+
+The root `render.yaml` is a Render Blueprint that creates both the Express API and the Vite static site. It also runs the idempotent demo seed once after the API's first successful deploy.
+
+1. Push the repository to GitHub.
+2. In Render, choose **New → Blueprint**, connect the repository, and deploy the Blueprint.
+3. Enter the requested secrets when prompted. Use a hosted MongoDB URI (for example, MongoDB Atlas); Render does not create a MongoDB database for this project.
+4. Add the deployed frontend URL to Clerk's allowed origins and redirect URLs, and configure Stripe's webhook to `https://booknow-api.onrender.com/api/stripe`.
+
+The Blueprint connects the frontend to the API and configures client-side route rewrites. The frontend URL is `https://booknow-frontend.onrender.com`; if you rename the frontend service or use a custom domain, update `CLIENT_URL` on the API service to match. Free API services may sleep when idle and take longer to respond to the first request.
+
 ## GitHub setup
 
 After creating an empty repository on GitHub, initialize and push this project from its root folder:
